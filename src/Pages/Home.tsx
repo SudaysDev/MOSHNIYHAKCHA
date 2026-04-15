@@ -32,7 +32,7 @@ const Home = () => {
       <br />
        <div>
         <button onClick={dec}>one down</button>
-        <span className='mr-[20px] ml-[20px]'>{count }</span>
+        <span className='mr-[20px] ml-[20px]'>{count}</span>
         <button onClick={inc}>one up</button>
       </div>
     </>
